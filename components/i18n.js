@@ -160,7 +160,7 @@ const en = {
       },
       {
         q: "Is RG Orchids Gardenia ready for interior possession?",
-        a: "Share your details in the form and our team will tell you the current possession status and timeline for each tower.",
+        a: "Yes. Homes are ready for interior possession, so you can start your interior work. Indicative possession is April 2027.",
       },
       {
         q: "What is the current offer price in RG Orchids Gardenia?",
@@ -329,7 +329,7 @@ const kn = {
       },
       {
         q: "RG Orchids Gardenia ಇಂಟೀರಿಯರ್ ಪೊಸೆಷನ್‌ಗೆ ಸಿದ್ಧವಿದೆಯೇ?",
-        a: "ಫಾರ್ಮ್‌ನಲ್ಲಿ ನಿಮ್ಮ ವಿವರಗಳನ್ನು ನೀಡಿ. ಪ್ರತಿ ಟವರ್‌ನ ಈಗಿನ ಪೊಸೆಷನ್ ಸ್ಥಿತಿ ಮತ್ತು ಸಮಯವನ್ನು ನಮ್ಮ ತಂಡ ತಿಳಿಸುತ್ತದೆ.",
+        a: "ಹೌದು. ಮನೆಗಳು ಇಂಟೀರಿಯರ್ ಪೊಸೆಷನ್‌ಗೆ ಸಿದ್ಧವಾಗಿವೆ, ನೀವು ಒಳಾಂಗಣ ಕೆಲಸ ಆರಂಭಿಸಬಹುದು. ಸೂಚಿತ ಪೊಸೆಷನ್ ಏಪ್ರಿಲ್ 2027.",
       },
       {
         q: "RG Orchids Gardenia ನಲ್ಲಿ ಈಗಿನ ಆಫರ್ ಬೆಲೆ ಎಷ್ಟು?",
