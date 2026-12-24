@@ -50,13 +50,12 @@ export default function FloorPlans() {
                     aria-label={t.plans.openAria}
                 >
                     <img
-                        src="/images/site-layout.webp"
-                        alt="Top view of the three RG Orchids Gardenia towers and landscaped grounds"
-                        width="1920"
-                        height="1080"
+                        src="/images/master-plan.webp"
+                        alt="RG Orchids Gardenia master plan: towers A, B and C, clubhouse, swimming pool, sports court, jogging track and 16 marked amenities"
+                        width="3060"
+                        height="1610"
                         loading="lazy"
                     />
-                    <span className="plans__label" aria-hidden="true">{t.plans.label}</span>
                     <span className="plans__zoomtag">
                         <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
                             <path
@@ -90,7 +89,7 @@ export default function FloorPlans() {
 
                     <div className="viewer__scroll">
                         <img
-                            src="/images/site-layout.webp"
+                            src="/images/master-plan.webp"
                             alt="Master plan, enlarged"
                             style={{ width: `${zoom * 100}%` }}
                         />

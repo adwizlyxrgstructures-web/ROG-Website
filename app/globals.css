@@ -1777,22 +1777,12 @@ html.lang-kn p, html.lang-kn li, html.lang-kn summary { line-height: 1.75; }
   .location__list { grid-column: 2; grid-row: 1 / span 3; }
 }
 
-/* Master plan label on the image */
-.plans__label {
-  position: absolute;
-  left: 50%;
-  top: 22px;
-  transform: translateX(-50%);
-  padding: 8px 18px;
-  border-radius: 999px;
-  background: rgba(255, 255, 255, 0.92);
-  color: var(--red);
-  font-weight: 700;
-  font-size: 0.95rem;
-  letter-spacing: 0.12em;
-  box-shadow: 0 4px 14px rgba(24, 10, 24, 0.18);
-  pointer-events: none;
-}
+/* Master plan drawing: never crop it */
+.plans .plans__frame img { aspect-ratio: auto; object-fit: contain; }
+/* Keep the Zoom button off the master plan legend */
+.plans .plans__frame { padding-bottom: 62px; }
+.plans .plans__zoomtag { bottom: 11px; }
 @media (max-width: 959px) {
-  .plans__label { top: 14px; padding: 5px 12px; font-size: 0.72rem; }
+  .plans .plans__frame { padding-bottom: 50px; }
+  .plans .plans__zoomtag { bottom: 8px; right: 10px; }
 }

@@ -87,7 +87,6 @@ const en = {
   plans: {
     h2: "Master Plan",
     lead: "Three towers on 2.7 acres, with more open space. Ask for the floor plans of each 3 BHK size.",
-    label: "MASTER PLAN",
     openAria: "Open the master plan in a zoomable viewer",
     viewer: "Master plan viewer",
   },
@@ -257,7 +256,6 @@ const kn = {
   plans: {
     h2: "ಮಾಸ್ಟರ್ ಪ್ಲಾನ್",
     lead: "2.7 ಎಕರೆಯಲ್ಲಿ ಮೂರು ಟವರ್‌ಗಳು, ಹೆಚ್ಚು ತೆರೆದ ಸ್ಥಳದೊಂದಿಗೆ. ಪ್ರತಿ 3 BHK ಗಾತ್ರದ ಫ್ಲೋರ್ ಪ್ಲಾನ್‌ಗಳನ್ನು ಕೇಳಿ.",
-    label: "ಮಾಸ್ಟರ್ ಪ್ಲಾನ್",
     openAria: "ಮಾಸ್ಟರ್ ಪ್ಲಾನ್ ಅನ್ನು ದೊಡ್ಡದಾಗಿ ನೋಡಿ",
     viewer: "ಮಾಸ್ಟರ್ ಪ್ಲಾನ್",
   },
