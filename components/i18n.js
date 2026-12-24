@@ -16,7 +16,7 @@ const en = {
 
   hero: {
     rera: "RERA Registered",
-    h1Pre: "3 BHK Homes as Big as ",
+    h1Pre: "3 BHK Homes Large as ",
     h1Accent: "Villas",
     h1Post: "",
     h1Loc: "Right Opposite Manyata Tech Park",
@@ -54,7 +54,7 @@ const en = {
   overview: {
     h2: "Luxury 3 BHK Apartments Opposite Manyata Tech Park",
     p1: " by RG Unique Structures is an ultra-luxury residential project in Nagawara, right opposite Manyata Tech Park. Just 132 exclusive 3 BHK homes across 3 towers (Basement + Ground + 10 floors) on 2.7 acres.",
-    p2: "With only 4 homes per floor, no common walls and 80% open space, every home feels like a villa. That’s why they call them Villomes: homes large as villas.",
+    p2: "With only 4 homes per floor, no common walls and more open space, every home feels like a villa. That’s why they call them Villomes: homes large as villas.",
   },
 
   amenities: {
@@ -65,7 +65,7 @@ const en = {
       "Floating balcony (12 × 12 ft) with a 180° view.",
       "Premium package included: home automation, centralized AC and false ceiling throughout.",
       "11,000+ sq ft clubhouse (G+2) with 16+ premium amenities.",
-      "80% open space and 38% undivided share of land (UDS).",
+      "More open space and a high undivided share of land (UDS).",
     ],
   },
 
@@ -86,7 +86,7 @@ const en = {
 
   plans: {
     h2: "Master Plan",
-    lead: "Three towers on 2.7 acres, with 80% of the land left open. Ask for the floor plans of each 3 BHK size.",
+    lead: "Three towers on 2.7 acres, with more open space. Ask for the floor plans of each 3 BHK size.",
     openAria: "Open the master plan in a zoomable viewer",
     viewer: "Master plan viewer",
   },
@@ -121,7 +121,11 @@ const en = {
       "Model flat: living room",
       "Model flat: kitchen",
       "Model flat: bedroom",
+      "Project exterior",
+      "Tower facade",
+      "Entrance gate",
     ],
+    concept: "Conceptual visual",
     play: "Play",
     view: "View",
     viewer: "Gallery viewer",
@@ -148,15 +152,15 @@ const en = {
       },
       {
         q: "What amenities does the project have?",
-        a: "An 11,000+ sq ft clubhouse (G+2) with 16+ premium amenities, including a swimming pool, gym, theatre, party hall and indoor games. 80% of the land is open space.",
+        a: "An 11,000+ sq ft clubhouse (G+2) with 16+ premium amenities, including a swimming pool, gym, theatre, party hall and indoor games, with more open space across the project.",
       },
       {
         q: "What comes included in every home?",
         a: "Home automation, centralized AC and false ceiling throughout, plus a 12 × 12 ft floating balcony with a 180° view.",
       },
       {
-        q: "Is RG Orchids Gardenia RERA registered?",
-        a: "Yes. The RERA registration number is PRM/KA/RERA/1251/309/PR/180227/001973.",
+        q: "What is the current offer price in RG Orchids Gardenia?",
+        a: "3 BHK homes currently start from ₹2.79 Cr*, at ₹15,000 per sq ft. Fill in the form to get the latest offer price for every home size.",
       },
     ],
   },
@@ -215,7 +219,7 @@ const kn = {
   overview: {
     h2: "ಮಾನ್ಯತಾ ಟೆಕ್ ಪಾರ್ಕ್ ಎದುರು ಐಷಾರಾಮಿ 3 BHK ಅಪಾರ್ಟ್‌ಮೆಂಟ್‌ಗಳು",
     p1: ", RG Unique Structures ಅವರ ಅಲ್ಟ್ರಾ-ಲಕ್ಷುರಿ ವಸತಿ ಯೋಜನೆ. ಇದು ನಾಗವಾರದಲ್ಲಿ, ಮಾನ್ಯತಾ ಟೆಕ್ ಪಾರ್ಕ್‌ನ ಎದುರೇ ಇದೆ. 2.7 ಎಕರೆಯಲ್ಲಿ 3 ಟವರ್‌ಗಳು (ಬೇಸ್‌ಮೆಂಟ್ + ಗ್ರೌಂಡ್ + 10 ಮಹಡಿಗಳು), ಕೇವಲ 132 ವಿಶೇಷ 3 BHK ಮನೆಗಳು.",
-    p2: "ಪ್ರತಿ ಮಹಡಿಗೆ ಕೇವಲ 4 ಮನೆಗಳು, ಹಂಚಿಕೆಯ ಗೋಡೆಗಳಿಲ್ಲ ಮತ್ತು 80% ತೆರೆದ ಸ್ಥಳ. ಹೀಗಾಗಿ ಪ್ರತಿಯೊಂದು ಮನೆಯೂ ವಿಲ್ಲಾದಂತೆ ಅನಿಸುತ್ತದೆ. ಅದಕ್ಕೇ ಇವುಗಳನ್ನು Villomes ಎಂದು ಕರೆಯುತ್ತಾರೆ: ವಿಲ್ಲಾದಷ್ಟು ದೊಡ್ಡ ಮನೆಗಳು.",
+    p2: "ಪ್ರತಿ ಮಹಡಿಗೆ ಕೇವಲ 4 ಮನೆಗಳು, ಹಂಚಿಕೆಯ ಗೋಡೆಗಳಿಲ್ಲ ಮತ್ತು ಹೆಚ್ಚು ತೆರೆದ ಸ್ಥಳ. ಹೀಗಾಗಿ ಪ್ರತಿಯೊಂದು ಮನೆಯೂ ವಿಲ್ಲಾದಂತೆ ಅನಿಸುತ್ತದೆ. ಅದಕ್ಕೇ ಇವುಗಳನ್ನು Villomes ಎಂದು ಕರೆಯುತ್ತಾರೆ: ವಿಲ್ಲಾದಷ್ಟು ದೊಡ್ಡ ಮನೆಗಳು.",
   },
 
   amenities: {
@@ -226,7 +230,7 @@ const kn = {
       "180° ನೋಟದ ಫ್ಲೋಟಿಂಗ್ ಬಾಲ್ಕನಿ (12 × 12 ಅಡಿ).",
       "ಪ್ರೀಮಿಯಂ ಪ್ಯಾಕೇಜ್ ಸೇರಿದೆ: ಹೋಮ್ ಆಟೊಮೇಷನ್, ಸೆಂಟ್ರಲೈಸ್ಡ್ AC ಮತ್ತು ಮನೆಯಾದ್ಯಂತ ಫಾಲ್ಸ್ ಸೀಲಿಂಗ್.",
       "16+ ಪ್ರೀಮಿಯಂ ಸೌಲಭ್ಯಗಳಿರುವ 11,000+ ಚ.ಅಡಿ ಕ್ಲಬ್‌ಹೌಸ್ (G+2).",
-      "80% ತೆರೆದ ಸ್ಥಳ ಮತ್ತು 38% ಅವಿಭಜಿತ ಭೂ ಪಾಲು (UDS).",
+      "ಹೆಚ್ಚು ತೆರೆದ ಸ್ಥಳ ಮತ್ತು ಹೆಚ್ಚಿನ ಅವಿಭಜಿತ ಭೂ ಪಾಲು (UDS).",
     ],
   },
 
@@ -247,7 +251,7 @@ const kn = {
 
   plans: {
     h2: "ಮಾಸ್ಟರ್ ಪ್ಲಾನ್",
-    lead: "2.7 ಎಕರೆಯಲ್ಲಿ ಮೂರು ಟವರ್‌ಗಳು, 80% ಭೂಮಿ ತೆರೆದ ಸ್ಥಳವಾಗಿ ಉಳಿದಿದೆ. ಪ್ರತಿ 3 BHK ಗಾತ್ರದ ಫ್ಲೋರ್ ಪ್ಲಾನ್‌ಗಳನ್ನು ಕೇಳಿ.",
+    lead: "2.7 ಎಕರೆಯಲ್ಲಿ ಮೂರು ಟವರ್‌ಗಳು, ಹೆಚ್ಚು ತೆರೆದ ಸ್ಥಳದೊಂದಿಗೆ. ಪ್ರತಿ 3 BHK ಗಾತ್ರದ ಫ್ಲೋರ್ ಪ್ಲಾನ್‌ಗಳನ್ನು ಕೇಳಿ.",
     openAria: "ಮಾಸ್ಟರ್ ಪ್ಲಾನ್ ಅನ್ನು ದೊಡ್ಡದಾಗಿ ನೋಡಿ",
     viewer: "ಮಾಸ್ಟರ್ ಪ್ಲಾನ್",
   },
@@ -282,7 +286,11 @@ const kn = {
       "ಮಾಡೆಲ್ ಫ್ಲಾಟ್: ಲಿವಿಂಗ್ ರೂಮ್",
       "ಮಾಡೆಲ್ ಫ್ಲಾಟ್: ಅಡುಗೆಮನೆ",
       "ಮಾಡೆಲ್ ಫ್ಲಾಟ್: ಬೆಡ್‌ರೂಮ್",
+      "ಪ್ರಾಜೆಕ್ಟ್ ಹೊರನೋಟ",
+      "ಟವರ್ ಮುಂಭಾಗ",
+      "ಪ್ರವೇಶ ದ್ವಾರ",
     ],
+    concept: "ಕಲ್ಪನಾತ್ಮಕ ಚಿತ್ರ",
     play: "ಪ್ಲೇ",
     view: "ನೋಡಿ",
     viewer: "ಗ್ಯಾಲರಿ",
@@ -309,15 +317,15 @@ const kn = {
       },
       {
         q: "ಯೋಜನೆಯಲ್ಲಿ ಯಾವ ಸೌಲಭ್ಯಗಳಿವೆ?",
-        a: "16+ ಪ್ರೀಮಿಯಂ ಸೌಲಭ್ಯಗಳಿರುವ 11,000+ ಚ.ಅಡಿ ಕ್ಲಬ್‌ಹೌಸ್ (G+2): ಈಜುಕೊಳ, ಜಿಮ್, ಥಿಯೇಟರ್, ಪಾರ್ಟಿ ಹಾಲ್ ಮತ್ತು ಒಳಾಂಗಣ ಆಟಗಳು ಸೇರಿದಂತೆ. 80% ಭೂಮಿ ತೆರೆದ ಸ್ಥಳ.",
+        a: "16+ ಪ್ರೀಮಿಯಂ ಸೌಲಭ್ಯಗಳಿರುವ 11,000+ ಚ.ಅಡಿ ಕ್ಲಬ್‌ಹೌಸ್ (G+2): ಈಜುಕೊಳ, ಜಿಮ್, ಥಿಯೇಟರ್, ಪಾರ್ಟಿ ಹಾಲ್ ಮತ್ತು ಒಳಾಂಗಣ ಆಟಗಳು ಸೇರಿದಂತೆ. ಯೋಜನೆಯಲ್ಲಿ ಹೆಚ್ಚು ತೆರೆದ ಸ್ಥಳವೂ ಇದೆ.",
       },
       {
         q: "ಪ್ರತಿ ಮನೆಯಲ್ಲಿ ಏನೆಲ್ಲಾ ಸೇರಿದೆ?",
         a: "ಹೋಮ್ ಆಟೊಮೇಷನ್, ಸೆಂಟ್ರಲೈಸ್ಡ್ AC ಮತ್ತು ಮನೆಯಾದ್ಯಂತ ಫಾಲ್ಸ್ ಸೀಲಿಂಗ್, ಜೊತೆಗೆ 180° ನೋಟದ 12 × 12 ಅಡಿ ಫ್ಲೋಟಿಂಗ್ ಬಾಲ್ಕನಿ.",
       },
       {
-        q: "RG Orchids Gardenia RERA ನೋಂದಾಯಿತವೇ?",
-        a: "ಹೌದು. RERA ನೋಂದಣಿ ಸಂಖ್ಯೆ PRM/KA/RERA/1251/309/PR/180227/001973.",
+        q: "RG Orchids Gardenia ನಲ್ಲಿ ಈಗಿನ ಆಫರ್ ಬೆಲೆ ಎಷ್ಟು?",
+        a: "3 BHK ಮನೆಗಳು ಈಗ ₹2.79 ಕೋಟಿ*ಯಿಂದ ಆರಂಭ, ಪ್ರತಿ ಚ.ಅಡಿಗೆ ₹15,000. ಪ್ರತಿ ಮನೆಯ ಗಾತ್ರದ ಇತ್ತೀಚಿನ ಆಫರ್ ಬೆಲೆ ಪಡೆಯಲು ಫಾರ್ಮ್ ಭರ್ತಿ ಮಾಡಿ.",
       },
     ],
   },

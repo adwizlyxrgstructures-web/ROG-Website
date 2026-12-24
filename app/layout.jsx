@@ -10,7 +10,7 @@ export const metadata = {
   metadataBase: new URL(SITE_URL),
   title: "RG Orchids Gardenia | Luxury 3 BHK Apartments Opposite Manyata Tech Park, Nagawara",
   description:
-    "RG Orchids Gardenia by RG Unique Structures: luxury 3 BHK apartments of 1,860 to 2,900 sq ft opposite Manyata Tech Park, Nagawara, North Bangalore. Only 132 homes, 4 per floor, 80% open space. From ₹2.79 Cr. Book a site visit.",
+    "RG Orchids Gardenia by RG Unique Structures: luxury 3 BHK apartments of 1,860 to 2,900 sq ft opposite Manyata Tech Park, Nagawara, North Bangalore. Only 132 homes, 4 per floor, more open space. From ₹2.79 Cr. Book a site visit.",
   keywords: [
     "RG Orchids Gardenia",
     "RG Unique Structures",

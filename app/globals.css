@@ -1727,3 +1727,52 @@ html.lang-kn p, html.lang-kn li, html.lang-kn summary { line-height: 1.75; }
 @media (max-width: 370px) {
   .site-header__logo img { height: 23px; }
 }
+
+
+/* ---------- Dec 24 client changes ---------- */
+/* New logo (taller mark, about 2.4 : 1) */
+.site-header__logo img { height: 62px; }
+@media (max-width: 959px) { .site-header__logo img { height: 52px; } }
+@media (max-width: 480px) { .site-header__logo img { height: 46px; } }
+@media (max-width: 370px) { .site-header__logo img { height: 40px; } }
+
+/* Gallery: "Conceptual visual" tag on concept renders */
+.gtile__concept {
+  position: absolute;
+  left: 50%;
+  bottom: 10px;
+  transform: translateX(-50%);
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgba(24, 10, 24, 0.6);
+  color: #fff;
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+  pointer-events: none;
+  transition: opacity 0.25s ease;
+}
+.gtile:hover .gtile__concept,
+.gtile:focus-visible .gtile__concept { opacity: 0; }
+@media (max-width: 959px) {
+  .gtile__concept { bottom: 5px; padding: 2px 7px; font-size: 0.6rem; }
+  .gtile:hover .gtile__concept { opacity: 1; }
+}
+
+/* Location: map full width so the project location reads clearly */
+.location__inner {
+  grid-template-columns: 1fr;
+  gap: clamp(20px, 3vw, 36px);
+}
+.location__map .plans__frame img { aspect-ratio: auto; object-fit: contain; }
+@media (min-width: 900px) {
+  .location__copy {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+    column-gap: 56px;
+    align-items: start;
+  }
+  .location__copy h2, .location__lead, .location .overview__btn { grid-column: 1; }
+  .location__list { grid-column: 2; grid-row: 1 / span 3; }
+}

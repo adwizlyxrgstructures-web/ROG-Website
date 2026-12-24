@@ -7,13 +7,16 @@ import { useLang } from "./Lang";
 const ITEMS = [
     { type: "video", src: "/video/hero.mp4", poster: "/video/hero-poster.jpg", cat: "exterior", caption: "Project walkthrough" },
     { type: "image", src: "/images/gallery/tower-elevation.webp", cat: "exterior", caption: "Tower elevation" },
-    { type: "image", src: "/images/gallery/floating-balcony.webp", cat: "exterior", caption: "Floating balcony" },
-    { type: "image", src: "/images/gallery/clubhouse-pool.webp", cat: "amenities", caption: "Clubhouse swimming pool" },
-    { type: "image", src: "/images/gallery/gym.webp", cat: "amenities", caption: "Gym" },
-    { type: "image", src: "/images/gallery/theatre.webp", cat: "amenities", caption: "Theatre" },
+    { type: "image", src: "/images/gallery/floating-balcony-concept.webp", cat: "exterior", caption: "Floating balcony", concept: true },
+    { type: "image", src: "/images/gallery/clubhouse-pool.webp", cat: "amenities", caption: "Clubhouse swimming pool", concept: true },
+    { type: "image", src: "/images/gallery/gym.webp", cat: "amenities", caption: "Gym", concept: true },
+    { type: "image", src: "/images/gallery/theatre.webp", cat: "amenities", caption: "Theatre", concept: true },
     { type: "image", src: "/images/gallery/living-room.webp", cat: "interiors", caption: "Model flat: living room" },
     { type: "image", src: "/images/gallery/kitchen.webp", cat: "interiors", caption: "Model flat: kitchen" },
     { type: "image", src: "/images/gallery/bedroom.webp", cat: "interiors", caption: "Model flat: bedroom" },
+    { type: "image", src: "/images/gallery/project-exterior.webp", cat: "exterior", caption: "Project exterior" },
+    { type: "image", src: "/images/gallery/tower-facade.webp", cat: "exterior", caption: "Tower facade" },
+    { type: "image", src: "/images/gallery/entrance-gate.webp", cat: "exterior", caption: "Entrance gate" },
 ];
 
 const TABS = ["all", "exterior", "amenities", "interiors"];
@@ -110,6 +113,7 @@ export default function ProjectGallery() {
                                     </svg>
                                 </span>
                             )}
+                            {item.concept && <span className="gtile__concept">{G.concept}</span>}
                             <span className="gtile__cap">{item.caption}</span>
                         </button>
                     ))}
@@ -160,7 +164,7 @@ export default function ProjectGallery() {
                         )}
                     </div>
 
-                    <p className="lightbox__caption">{current.caption}</p>
+                    <p className="lightbox__caption">{current.caption}{current.concept ? ` · ${G.concept}` : ""}</p>
 
                     {list.length > 1 && (
                         <>

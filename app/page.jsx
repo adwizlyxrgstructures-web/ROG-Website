@@ -19,7 +19,7 @@ const JSON_LD = {
       description:
         "Luxury 3 BHK apartments of 1,860 to 2,900 sq ft opposite Manyata Tech Park, Nagawara, North Bangalore. 132 homes across 3 towers on 2.7 acres.",
       numberOfAccommodationUnits: 132,
-      telephone: "+91 99889 96506",
+      telephone: "+91 96111 40943",
       address: {
         "@type": "PostalAddress",
         streetAddress: "Opposite Manyata Tech Park, Nagawara",
@@ -37,7 +37,7 @@ const JSON_LD = {
       "@type": "Organization",
       name: "RG Unique Structures Pvt. Ltd.",
       url: "https://rgstructures.in/",
-      telephone: "+91 99889 96506",
+      telephone: "+91 96111 40943",
     },
     {
       "@type": "FAQPage",
