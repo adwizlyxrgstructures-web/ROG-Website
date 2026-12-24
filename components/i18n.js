@@ -87,6 +87,7 @@ const en = {
   plans: {
     h2: "Master Plan",
     lead: "Three towers on 2.7 acres, with more open space. Ask for the floor plans of each 3 BHK size.",
+    label: "MASTER PLAN",
     openAria: "Open the master plan in a zoomable viewer",
     viewer: "Master plan viewer",
   },
@@ -157,6 +158,10 @@ const en = {
       {
         q: "What comes included in every home?",
         a: "Home automation, centralized AC and false ceiling throughout, plus a 12 × 12 ft floating balcony with a 180° view.",
+      },
+      {
+        q: "Is RG Orchids Gardenia ready for interior possession?",
+        a: "Share your details in the form and our team will tell you the current possession status and timeline for each tower.",
       },
       {
         q: "What is the current offer price in RG Orchids Gardenia?",
@@ -252,6 +257,7 @@ const kn = {
   plans: {
     h2: "ಮಾಸ್ಟರ್ ಪ್ಲಾನ್",
     lead: "2.7 ಎಕರೆಯಲ್ಲಿ ಮೂರು ಟವರ್‌ಗಳು, ಹೆಚ್ಚು ತೆರೆದ ಸ್ಥಳದೊಂದಿಗೆ. ಪ್ರತಿ 3 BHK ಗಾತ್ರದ ಫ್ಲೋರ್ ಪ್ಲಾನ್‌ಗಳನ್ನು ಕೇಳಿ.",
+    label: "ಮಾಸ್ಟರ್ ಪ್ಲಾನ್",
     openAria: "ಮಾಸ್ಟರ್ ಪ್ಲಾನ್ ಅನ್ನು ದೊಡ್ಡದಾಗಿ ನೋಡಿ",
     viewer: "ಮಾಸ್ಟರ್ ಪ್ಲಾನ್",
   },
@@ -322,6 +328,10 @@ const kn = {
       {
         q: "ಪ್ರತಿ ಮನೆಯಲ್ಲಿ ಏನೆಲ್ಲಾ ಸೇರಿದೆ?",
         a: "ಹೋಮ್ ಆಟೊಮೇಷನ್, ಸೆಂಟ್ರಲೈಸ್ಡ್ AC ಮತ್ತು ಮನೆಯಾದ್ಯಂತ ಫಾಲ್ಸ್ ಸೀಲಿಂಗ್, ಜೊತೆಗೆ 180° ನೋಟದ 12 × 12 ಅಡಿ ಫ್ಲೋಟಿಂಗ್ ಬಾಲ್ಕನಿ.",
+      },
+      {
+        q: "RG Orchids Gardenia ಇಂಟೀರಿಯರ್ ಪೊಸೆಷನ್‌ಗೆ ಸಿದ್ಧವಿದೆಯೇ?",
+        a: "ಫಾರ್ಮ್‌ನಲ್ಲಿ ನಿಮ್ಮ ವಿವರಗಳನ್ನು ನೀಡಿ. ಪ್ರತಿ ಟವರ್‌ನ ಈಗಿನ ಪೊಸೆಷನ್ ಸ್ಥಿತಿ ಮತ್ತು ಸಮಯವನ್ನು ನಮ್ಮ ತಂಡ ತಿಳಿಸುತ್ತದೆ.",
       },
       {
         q: "RG Orchids Gardenia ನಲ್ಲಿ ಈಗಿನ ಆಫರ್ ಬೆಲೆ ಎಷ್ಟು?",

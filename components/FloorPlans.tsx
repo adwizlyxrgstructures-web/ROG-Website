@@ -56,6 +56,7 @@ export default function FloorPlans() {
                         height="1080"
                         loading="lazy"
                     />
+                    <span className="plans__label" aria-hidden="true">{t.plans.label}</span>
                     <span className="plans__zoomtag">
                         <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
                             <path
