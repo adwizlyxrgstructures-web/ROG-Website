@@ -10,8 +10,9 @@ import Script from "next/script";
 export const SITE_URL =
   process.env.NEXT_PUBLIC_SITE_URL ||
   (process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : "http://localhost:3000");
-// Google Tag Manager container, e.g. GTM-ABC1234. Set NEXT_PUBLIC_GTM_ID in Vercel; nothing loads without it.
-const GTM_ID = /^GTM-[A-Z0-9]+$/.test(process.env.NEXT_PUBLIC_GTM_ID || "") ? process.env.NEXT_PUBLIC_GTM_ID : "";
+// Google Tag Manager container. NEXT_PUBLIC_GTM_ID in Vercel overrides it; otherwise the RG Structures container is used.
+const DEFAULT_GTM_ID = "GTM-TQBHQLLL";
+const GTM_ID = /^GTM-[A-Z0-9]+$/.test(process.env.NEXT_PUBLIC_GTM_ID || "") ? process.env.NEXT_PUBLIC_GTM_ID : DEFAULT_GTM_ID;
 
 export const metadata = {
   metadataBase: new URL(SITE_URL),
