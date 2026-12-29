@@ -3,8 +3,15 @@ import "@fontsource-variable/fraunces/wght-italic.css";
 import "@fontsource-variable/figtree";
 import "@fontsource-variable/noto-sans-kannada";
 import "./globals.css";
+import Script from "next/script";
 
-const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000";
+// Public address used for canonical and share-image URLs. Order: NEXT_PUBLIC_SITE_URL (set this when a
+// custom domain is added), then the production domain Vercel provides at build time, then local dev.
+export const SITE_URL =
+  process.env.NEXT_PUBLIC_SITE_URL ||
+  (process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : "http://localhost:3000");
+// Google Tag Manager container, e.g. GTM-ABC1234. Set NEXT_PUBLIC_GTM_ID in Vercel; nothing loads without it.
+const GTM_ID = /^GTM-[A-Z0-9]+$/.test(process.env.NEXT_PUBLIC_GTM_ID || "") ? process.env.NEXT_PUBLIC_GTM_ID : "";
 
 export const metadata = {
   metadataBase: new URL(SITE_URL),
@@ -39,7 +46,19 @@ export const viewport = { width: "device-width", initialScale: 1, themeColor: "#
 export default function RootLayout({ children }) {
   return (
     <html lang="en-IN">
-      <body suppressHydrationWarning>{children}</body>
+      <body suppressHydrationWarning>
+        {GTM_ID && (
+          <noscript>
+            <iframe src={`https://www.googletagmanager.com/ns.html?id=${GTM_ID}`} height="0" width="0" style={{ display: "none", visibility: "hidden" }} />
+          </noscript>
+        )}
+        {children}
+        {GTM_ID && (
+          <Script id="gtm" strategy="afterInteractive">
+            {`(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','${GTM_ID}');`}
+          </Script>
+        )}
+      </body>
     </html>
   );
 }

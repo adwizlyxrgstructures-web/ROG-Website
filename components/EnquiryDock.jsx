@@ -94,8 +94,16 @@ export default function EnquiryDock({ inHero }) {
       });
       const json = await res.json().catch(() => ({}));
       if (!res.ok) throw new Error(json.error || "Request failed");
+      const first = data.name.trim().split(/\s+/)[0];
       setStatus("done");
-      setMessage(f.thanks(data.name.split(" ")[0]));
+      setMessage(f.thanks(first));
+      // The name stays in this browser tab only; it is never put in the URL.
+      try {
+        sessionStorage.setItem("rg_enquiry_first", first);
+        sessionStorage.setItem("rg_enquiry_new", "1"); // lets the thank-you page count this submission once
+      } catch {}
+      // A full page load (not client-side navigation) so Tag Manager / Ads page-view triggers fire.
+      window.location.assign(lang === "kn" ? "/thank-you?lang=kn" : "/thank-you");
     } catch {
       setStatus("error");
       setMessage(f.failed);

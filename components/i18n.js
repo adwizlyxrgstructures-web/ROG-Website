@@ -51,6 +51,28 @@ const en = {
     closeForm: "Close enquiry form",
   },
 
+  thankyou: {
+    metaTitle: "Thank you | RG Orchids Gardenia",
+    title: (first) => (first ? `Thank you, ${first}!` : "Thank you!"),
+    lead: "Your enquiry for RG Orchids Gardenia has been received. Our team will call you shortly.",
+    nextTitle: "What happens next",
+    steps: [
+      "Our team calls you to understand what you are looking for.",
+      "We share the latest price and floor plans for your preferred home size.",
+      "We fix a convenient time for your site visit.",
+    ],
+    recapTitle: "RG Orchids Gardenia at a glance",
+    recap: [
+      "3 BHK homes, 1,860 to 2,900 sq ft",
+      "Opposite Manyata Tech Park, Nagawara",
+      "Only 132 homes, just 4 per floor",
+      "Starting from ₹2.79 Cr*",
+    ],
+    call: "Call +91 96111 40943",
+    whatsapp: "Chat on WhatsApp",
+    back: "Back to the project page",
+  },
+
   overview: {
     h2: "Luxury 3 BHK Apartments Opposite Manyata Tech Park",
     p1: " by RG Unique Structures is an ultra-luxury residential project in Nagawara, right opposite Manyata Tech Park. Just 132 exclusive 3 BHK homes across 3 towers (Basement + Ground + 10 floors) on 2.7 acres.",
@@ -218,6 +240,28 @@ const kn = {
     failed: "ವಿಚಾರಣೆ ಕಳುಹಿಸಲಾಗಲಿಲ್ಲ. ನಿಮ್ಮ ಇಂಟರ್ನೆಟ್ ಸಂಪರ್ಕ ಪರಿಶೀಲಿಸಿ, ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.",
     dialog: "ವಿಚಾರಣೆ ಫಾರ್ಮ್",
     closeForm: "ವಿಚಾರಣೆ ಫಾರ್ಮ್ ಮುಚ್ಚಿ",
+  },
+
+  thankyou: {
+    metaTitle: "ಧನ್ಯವಾದಗಳು | RG Orchids Gardenia",
+    title: (first) => (first ? `ಧನ್ಯವಾದಗಳು, ${first}!` : "ಧನ್ಯವಾದಗಳು!"),
+    lead: "RG Orchids Gardenia ಕುರಿತ ನಿಮ್ಮ ವಿಚಾರಣೆ ನಮಗೆ ತಲುಪಿದೆ. ನಮ್ಮ ತಂಡ ಶೀಘ್ರದಲ್ಲೇ ನಿಮಗೆ ಕರೆ ಮಾಡುತ್ತದೆ.",
+    nextTitle: "ಮುಂದೆ ಏನಾಗುತ್ತದೆ",
+    steps: [
+      "ನಿಮಗೆ ಏನು ಬೇಕು ಎಂದು ತಿಳಿಯಲು ನಮ್ಮ ತಂಡ ನಿಮಗೆ ಕರೆ ಮಾಡುತ್ತದೆ.",
+      "ನಿಮಗೆ ಬೇಕಾದ ಮನೆ ಗಾತ್ರದ ಇತ್ತೀಚಿನ ಬೆಲೆ ಮತ್ತು ಫ್ಲೋರ್ ಪ್ಲಾನ್‌ಗಳನ್ನು ಹಂಚಿಕೊಳ್ಳುತ್ತೇವೆ.",
+      "ನಿಮ್ಮ ಸೈಟ್ ಭೇಟಿಗೆ ಅನುಕೂಲವಾದ ಸಮಯ ನಿಗದಿ ಮಾಡುತ್ತೇವೆ.",
+    ],
+    recapTitle: "RG Orchids Gardenia ಒಂದು ನೋಟದಲ್ಲಿ",
+    recap: [
+      "3 BHK ಮನೆಗಳು, 1,860 ರಿಂದ 2,900 ಚ.ಅಡಿ",
+      "ಮಾನ್ಯತಾ ಟೆಕ್ ಪಾರ್ಕ್ ಎದುರು, ನಾಗವಾರ",
+      "ಕೇವಲ 132 ಮನೆಗಳು, ಪ್ರತಿ ಮಹಡಿಗೆ 4 ಮಾತ್ರ",
+      "₹2.79 ಕೋಟಿ* ಯಿಂದ ಆರಂಭ",
+    ],
+    call: "ಕರೆ ಮಾಡಿ +91 96111 40943",
+    whatsapp: "ವಾಟ್ಸಾಪ್‌ನಲ್ಲಿ ಮಾತನಾಡಿ",
+    back: "ಪ್ರಾಜೆಕ್ಟ್ ಪುಟಕ್ಕೆ ಹಿಂತಿರುಗಿ",
   },
 
   overview: {

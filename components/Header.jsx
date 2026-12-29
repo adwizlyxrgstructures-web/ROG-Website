@@ -2,13 +2,13 @@
 
 import { useLang } from "./Lang";
 
-export default function Header() {
+export default function Header({ homeHref = "#top" }) {
   const { t, lang, toggle } = useLang();
   return (
     <header className="site-header">
 
       {/* Existing logo */}
-      <a href="#top" className="site-header__logo"
+      <a href={homeHref} className="site-header__logo"
         aria-label="RG Orchids Gardenia, home">
         <img
           src="/logo/rg-orchids-gardenia-new.webp"
