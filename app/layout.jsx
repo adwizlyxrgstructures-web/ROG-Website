@@ -7,9 +7,8 @@ import Script from "next/script";
 
 // Public address used for canonical and share-image URLs. Order: NEXT_PUBLIC_SITE_URL (set this when a
 // custom domain is added), then the production domain Vercel provides at build time, then local dev.
-export const SITE_URL =
-  process.env.NEXT_PUBLIC_SITE_URL ||
-  (process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : "http://localhost:3000");
+// The public address of the site (rggardenia.com redirects to www). NEXT_PUBLIC_SITE_URL in Vercel overrides it.
+export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://www.rggardenia.com";
 // Google Tag Manager container. NEXT_PUBLIC_GTM_ID in Vercel overrides it; otherwise the RG Structures container is used.
 const DEFAULT_GTM_ID = "GTM-TQBHQLLL";
 const GTM_ID = /^GTM-[A-Z0-9]+$/.test(process.env.NEXT_PUBLIC_GTM_ID || "") ? process.env.NEXT_PUBLIC_GTM_ID : DEFAULT_GTM_ID;
